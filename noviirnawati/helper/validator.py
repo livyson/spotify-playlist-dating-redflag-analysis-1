@@ -15,7 +15,7 @@ def validate_url(url_to_validate: str) -> bool:
 
 
 def dct_is_empty_or_none(dct: dict) -> bool:
-    return None is dct and {} != dct
+    return dct is None or dct == {}
 
 
 def str_is_empty_or_none(string: str) -> bool:
